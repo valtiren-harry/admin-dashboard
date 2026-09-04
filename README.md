@@ -20,6 +20,7 @@ distributed systems monitoring, cascading infrastructure failures,
 service dependency management, and real-time operational recovery workflows.
 
 Built as a production-oriented infrastructure interface inspired by:
+
 - observability platforms
 - infrastructure operations tooling
 - SaaS operational control systems
@@ -30,7 +31,6 @@ Built as a production-oriented infrastructure interface inspired by:
 > maintainable architecture, and backend-oriented engineering execution.
 
 ---
-
 
 ## 📚 Table of Contents
 
@@ -46,25 +46,29 @@ Built as a production-oriented infrastructure interface inspired by:
 
 ## ⚙️ Features
 
- **Distributed Infrastructure Simulation**
-  - Real-time service degradation cycles
-  - Cascading dependency failures
-  - Operational recovery orchestration
-  - Infrastructure health monitoring
+**Distributed Infrastructure Simulation**
+
+- Real-time service degradation cycles
+- Cascading dependency failures
+- Operational recovery orchestration
+- Infrastructure health monitoring
 
 - **Operational Event Feed**
+
   - Incident escalation tracking
   - Recovery protocol logging
   - Cascade propagation visibility
   - Infrastructure alert streams
 
 - **Service Topology Layer**
+
   - Distributed infrastructure nodes
   - Service dependency relationships
   - Health propagation simulation
   - Operational status indicators
 
 - **Recovery & Isolation Systems**
+
   - Recovery protocol execution
   - Infrastructure isolation actions
   - Tradeoff-based operational decisions
@@ -77,17 +81,18 @@ Built as a production-oriented infrastructure interface inspired by:
   - Dark operational interface
   - Infrastructure-oriented visual hierarchy
 
-
 ---
 
 ## 🏗 Architecture
 
 - **Frontend-driven operational simulation**
+
   - Infrastructure state managed through React state orchestration
   - Simulated service topology and dependency propagation
   - Real-time degradation/recovery cycles
 
 - **Infrastructure-oriented structure**
+
   - Distributed service simulation
   - Operational event feed
   - Dependency-aware system logic
@@ -104,6 +109,7 @@ Built as a production-oriented infrastructure interface inspired by:
 ## 📡 Infrastructure Model
 
 The platform simulates:
+
 - API gateways
 - telemetry systems
 - infrastructure monitoring services
@@ -113,12 +119,14 @@ The platform simulates:
 - cooling/recovery infrastructure
 
 Each service:
+
 - maintains independent health states
 - participates in dependency chains
 - reacts to cascading degradation
 - contributes to global infrastructure stability
 
 Operational failures can:
+
 - propagate through dependency networks
 - degrade related services
 - trigger critical infrastructure alerts
@@ -161,6 +169,7 @@ Any new config sections added on the monitoring side will appear as raw fields u
 - Dark theme is enabled by default
 
 You can:
+
 - Extend the Shadcn theme
 - Add new Tailwind utilities
 - Swap layouts while keeping the same data loaders
@@ -189,13 +198,12 @@ You can:
 
 ## 🖼 Screenshots
 
-![Dashboard preview](https://github.com/longway-dev/Admin-Dashboard/blob/main/screenshots/1.png) 
+![Dashboard preview](https://github.com/longway-harry/Admin-Dashboard/blob/main/screenshots/1.png)
 
-![Docker preview](https://github.com/longway-dev/Admin-Dashboard/blob/main/screenshots/2.png)  
+![Docker preview](https://github.com/longway-harry/Admin-Dashboard/blob/main/screenshots/2.png)
 
-![Databases preview](https://github.com/longway-dev/Admin-Dashboard/blob/main/screenshots/3.png)  
+![Databases preview](https://github.com/longway-harry/Admin-Dashboard/blob/main/screenshots/3.png)
 
-![Queues preview](https://github.com/longway-dev/Admin-Dashboard/blob/main/screenshots/4.png)
-
+![Queues preview](https://github.com/longway-harry/Admin-Dashboard/blob/main/screenshots/4.png)
 
 ---
