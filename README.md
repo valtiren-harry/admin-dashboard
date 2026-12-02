@@ -205,13 +205,3 @@ You can:
 ![Databases preview](https://github.com/longway-harry/Admin-Dashboard/blob/main/screenshots/3.png)
 
 ![Queues preview](https://github.com/longway-harry/Admin-Dashboard/blob/main/screenshots/4.png)
-
-
----
-
-## Author
-
-**Abdalla Aboaziz**
-
-- GitHub: [github.com/Abdalla-Aboaziz]([https://github.com/Longway-Harry](https://github.com/Longway-Harry))
-- 📧 pnu4764@gmail.com
